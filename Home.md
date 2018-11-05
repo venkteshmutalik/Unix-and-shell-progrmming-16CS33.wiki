@@ -24,7 +24,17 @@ The following steps have been followed
 2.inserted the content in the newfile.txt file
 3.Using the tailf command the last 10 lines of newfile.txt file have been listed
 
+Options:
+1)-n : displays the last n number of lines 
+2)-h : displays the helper text and edit
 
+
+
+
+Explanation
+The following steps have been followed:
+1) -n option has been used as -5 along with the command tailf in order to print the last five lines of newfile.txt
+2)-h option has been used to display helper text.
 
 
 
