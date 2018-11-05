@@ -30,7 +30,7 @@ Options:
 
 
 https://github.com/venkteshmutalik/Unix-and-shell-progrmming-16CS33/blob/master/Screenshot%20(5).png
-
+https://github.com/venkteshmutalik/Unix-and-shell-progrmming-16CS33/blob/master/Screenshot%20(6).png
 
 
 
