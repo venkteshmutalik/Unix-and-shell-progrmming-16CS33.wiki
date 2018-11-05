@@ -11,3 +11,9 @@ tailf  will print out the last 10 lines of the given file and then wait
        logging is infrequent and the user desires that the hard disk spin down
        to conserve battery life.
 
+https://github.com/venkteshmutalik/Unix-and-shell-progrmming-16CS33/blob/master/Screenshot%20(3).png
+
+
+
+
+
