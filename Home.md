@@ -1,6 +1,8 @@
 
 Command Name : tailf
 Description:
+
+
        tailf  will print out the last 10 lines of the given file and then wait
        for this file to grow.  It is similar to tail -f but  does  not  access
        the  file  when  it  is  not  growing.  This has the side effect of not
